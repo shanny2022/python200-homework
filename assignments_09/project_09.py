@@ -1,4 +1,5 @@
 # Week 9: Data in the Cloud
+# Video link: https://docs.google.com/document/d/1PcpSSt7h1ULouM_yaIQJ_9w9LTzheYe2z-3sGdAHHfw/edit?usp=drive_link
 
 
 from datetime import date, timedelta
