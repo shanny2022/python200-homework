@@ -43,7 +43,7 @@ def extract_weather():
 
 
 def to_records(daily):
-    # Expected and received 365 days in local verification. Missing dates
+    # Expected and received 365 days in hosted verification. Missing dates
     # would suggest a partial response or an API gap.
     expected_dates = [
         (START + timedelta(days=offset)).isoformat()
@@ -84,7 +84,7 @@ def main():
     print("Last record:")
     pprint(records[-1])
     # Each date is a primary key. An upsert updates the same date on reruns,
-    # so rerunning the same year leaves the row count unchanged. Two local
+    # so rerunning the same year leaves the row count unchanged. Two hosted
     # runs both showed 366 rows: 365 archive dates and one practice row.
     safe_upsert(supabase, records)
     verify_load(supabase)
