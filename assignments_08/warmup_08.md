@@ -4,7 +4,7 @@
 
 ### 1. The economics of cloud computing
 
-Cloud computing shifts most spending from buying servers up front to paying for resources as I use them. Owning servers means paying for enough hardware to handle peak demand and maintaining it even when it sits idle.
+Cloud computing shifts spending from an upfront capital expense for servers to an operating expense based on what I use. Owning servers means paying for enough hardware to handle peak demand and maintaining it even when it sits idle.
 
 ### 2. Vertical and horizontal scaling
 
@@ -31,11 +31,11 @@ Vertical scaling means upgrading one machine, such as giving a database server m
 
 ### 4. Managed data platforms
 
-A managed platform like Snowflake supplies an integrated environment for storing and querying data. Compared with assembling the stack directly on AWS or GCP, I spend less time provisioning, maintaining, and scaling it, and I give up some ability to customize the infrastructure or move workloads elsewhere.
+A managed platform like Snowflake supplies an integrated environment for storing and querying data. Compared with assembling the stack directly on AWS or GCP, I spend less time provisioning, maintaining, and scaling it, and I give up some ability to customize the infrastructure or move workloads elsewhere. The managed platform can also cost more than running the underlying resources directly.
 
 ### 5. When local infrastructure makes sense
 
-An existing server can be the better choice for a steady, predictable workload that already fits on it. If the work needs no extra capacity or remote access, renting cloud resources can add a recurring bill without solving a problem.
+If my dataset fits comfortably on one machine and the work has modest compute needs, running locally is often faster and cheaper. That makes local processing a good starting point for a prototype.
 
 ## Part 2 — Cloud Landscape
 
