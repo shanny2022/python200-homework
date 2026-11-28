@@ -2,7 +2,7 @@
 
 ## Supabase setup
 
-The `python200` project and the `weather_raw` and `weather_enriched` tables are pending dashboard verification. The repository already ignores `.env` files, including the one planned for Week 9.
+The Supabase project responds, and its base URL and publishable key are saved in the ignored local `.env`. The Data API did not find `weather_raw` or `weather_enriched` in the public schema. Creating or verifying both tables in the dashboard is still pending.
 
 ## AWS cost analysis
 
